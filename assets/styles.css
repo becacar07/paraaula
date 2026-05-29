@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.fonte {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+} 
+
+.bolinhas{
+    display: flex;
+    justify-content: center;
+    color: rgb(230, 0, 255);
+    gap: 20px;
+    margin: 20px;
+}
+
+.numero1{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 50px;
+   height: 50px;
+   background-color: black;
+   border: 2px solid inherit;
+   border-radius: 50%;
+   
+}
+.numero2{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 50px;
+   height: 50px;
+   background-color: black;
+   border: 2px solid inherit;
+   border-radius: 50%;
+   
+}
+.numero3{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 50px;
+   height: 50px;
+   background-color: black;
+   border: 2px solid inherit;
+   border-radius: 50%;
+}
+
+.principal{
+    display: block;
+    background-color: antiquewhite;
+    width: 500px;
+    height: auto;
+    border-radius: 10px;
+    margin: 0 auto;
+    padding-left: 10px;
+}
+.botao{
+    display: block;
+    margin: 15px;
+}
+
+input{
+display: block;
+border-radius: 10px;
+width: 450px;
+height: 30px;
+margin-top: 5px;
+}
+
+#submit{
+ margin-left: 15px;
+}
+
+#submit input{
+
+    background-color: violet;
+}
+#submit input:hover{
+    background-color: blueviolet;
+    cursor: pointer;
+}
+.numero1, .numero2, .numero3 {
+    visibility: hidden;
+}
+
+.ativo {
+    visibility: visible;
+}
